@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 jobs:
   ipa:
-    runs-on: macos-14
+    runs-on: macos-26-intel
     defaults:
       run:
         working-directory: phonepulse
